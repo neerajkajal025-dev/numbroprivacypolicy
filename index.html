@@ -1,0 +1,1615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NumBro — Privacy Policy</title>
+    <meta name="description" content="Official Privacy Policy for NumBro. Learn how we handle your information and respect your privacy. Premium, secure, and user-centric.">
+    
+    <!-- Inline Premium Favicon (SVG Shield with Letter N) -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%2300f2fe'/%3E%3Cstop offset='100%25' stop-color='%234facfe'/%3E%3C/linearGradient%3E%3ClinearGradient id='g2' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23b100ff'/%3E%3Cstop offset='100%25' stop-color='%237f00ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='24' fill='%230a0915'/%3E%3Cpath d='M30,25 L50,15 L70,25 L70,55 C70,70 50,85 50,85 C50,85 30,70 30,55 Z' fill='url(%23g2)' opacity='0.3'/%3E%3Cpath d='M35,30 L50,20 L65,30 L65,55 C65,67 50,80 50,80 C50,80 35,67 35,55 Z' fill='url(%23g)'/%3E%3Cpath d='M42,60 L42,40 L47,40 L58,55 L58,40 L63,40 L63,60 L58,60 L47,45 L47,60 Z' fill='%23ffffff'/%3E%3C/svg%3E">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        /* CSS RESET & VARIABLES */
+        :root {
+            --bg-dark: #070610;
+            --bg-dark-accent: #0b0a1a;
+            --card-bg: rgba(255, 255, 255, 0.03);
+            --card-border: rgba(255, 255, 255, 0.06);
+            --card-border-hover: rgba(127, 0, 255, 0.4);
+            
+            --text-primary: #f3f4f6;
+            --text-secondary: #9ca3af;
+            --text-muted: #6b7280;
+            
+            --primary-gradient: linear-gradient(135deg, #00f2fe 0%, #4facfe 100%);
+            --secondary-gradient: linear-gradient(135deg, #b100ff 0%, #7f00ff 100%);
+            --accent-gradient: linear-gradient(135deg, #00f2fe 0%, #9b51e0 50%, #7f00ff 100%);
+            --hover-gradient: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            
+            --blue-accent: #00f2fe;
+            --purple-accent: #b100ff;
+            --font-headings: 'Outfit', sans-serif;
+            --font-body: 'Inter', sans-serif;
+            
+            --transition-smooth: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+            --transition-fast: all 0.2s ease;
+            
+            --glow-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+            --neon-blue-glow: 0 0 20px rgba(0, 242, 254, 0.25);
+            --neon-purple-glow: 0 0 20px rgba(177, 0, 255, 0.25);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            overflow-x: hidden;
+            line-height: 1.6;
+            position: relative;
+        }
+
+        /* CUSTOM SCROLLBAR */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: var(--bg-dark);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--purple-accent);
+        }
+
+        /* BACKGROUND GLOW SHAPES & ANIMATION */
+        .bg-shapes {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            overflow: hidden;
+            pointer-events: none;
+        }
+
+        .bg-shape {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(120px);
+            opacity: 0.45;
+            mix-blend-mode: screen;
+            animation: float 25s infinite alternate ease-in-out;
+        }
+
+        .bg-shape-1 {
+            top: -10%;
+            left: -10%;
+            width: 60vw;
+            height: 60vw;
+            background: radial-gradient(circle, var(--blue-accent) 0%, rgba(0, 242, 254, 0) 70%);
+            animation-duration: 20s;
+        }
+
+        .bg-shape-2 {
+            top: 40%;
+            right: -15%;
+            width: 50vw;
+            height: 50vw;
+            background: radial-gradient(circle, var(--purple-accent) 0%, rgba(177, 0, 255, 0) 70%);
+            animation-duration: 30s;
+            animation-delay: -5s;
+        }
+
+        .bg-shape-3 {
+            bottom: -5%;
+            left: 15%;
+            width: 45vw;
+            height: 45vw;
+            background: radial-gradient(circle, #3b82f6 0%, rgba(59, 130, 246, 0) 70%);
+            animation-duration: 25s;
+            animation-delay: -10s;
+        }
+
+        /* Interactive mouse glow */
+        .interactive-glow {
+            position: fixed;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(127, 0, 255, 0.08) 0%, rgba(0, 242, 254, 0.01) 50%, rgba(0,0,0,0) 70%);
+            border-radius: 50%;
+            top: 0;
+            left: 0;
+            transform: translate(-50%, -50%);
+            pointer-events: none;
+            z-index: -1;
+            mix-blend-mode: screen;
+            transition: transform 0.1s ease-out;
+            filter: blur(40px);
+        }
+
+        @keyframes float {
+            0% {
+                transform: translate(0, 0) rotate(0deg) scale(1);
+            }
+            50% {
+                transform: translate(8%, 5%) rotate(180deg) scale(1.1);
+            }
+            100% {
+                transform: translate(-4%, -8%) rotate(360deg) scale(0.95);
+            }
+        }
+
+        /* HEADER & NAVIGATION */
+        header {
+            position: sticky;
+            top: 0;
+            width: 100%;
+            z-index: 100;
+            background: rgba(7, 6, 16, 0.65);
+            backdrop-filter: blur(20px) saturate(180%);
+            -webkit-backdrop-filter: blur(20px) saturate(180%);
+            border-bottom: 1px solid var(--card-border);
+            transition: var(--transition-smooth);
+        }
+
+        header.scrolled {
+            background: rgba(7, 6, 16, 0.85);
+            box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+            border-bottom: 1px solid rgba(127, 0, 255, 0.15);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1.25rem 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            text-decoration: none;
+            font-family: var(--font-headings);
+            font-weight: 800;
+            font-size: 1.5rem;
+            letter-spacing: -0.5px;
+            color: var(--text-primary);
+        }
+
+        .logo img {
+            width: 36px;
+            height: 36px;
+            border-radius: 8px;
+            object-fit: contain;
+            transition: var(--transition-smooth);
+        }
+
+        .logo:hover img {
+            transform: rotate(-10deg) scale(1.1);
+            filter: drop-shadow(0 0 8px var(--blue-accent));
+        }
+
+        .logo-text {
+            background: var(--accent-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 800;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-link a {
+            text-decoration: none;
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            font-weight: 500;
+            transition: var(--transition-fast);
+            position: relative;
+            padding: 0.25rem 0;
+        }
+
+        .nav-link a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary-gradient);
+            transition: var(--transition-fast);
+            border-radius: 2px;
+        }
+
+        .nav-link a:hover {
+            color: var(--text-primary);
+        }
+
+        .nav-link a:hover::after {
+            width: 100%;
+        }
+
+        .cta-btn {
+            background: var(--secondary-gradient);
+            color: var(--text-primary);
+            text-decoration: none;
+            padding: 0.6rem 1.4rem;
+            border-radius: 30px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            transition: var(--transition-smooth);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            border: 1px solid rgba(255,255,255,0.1);
+            box-shadow: var(--neon-purple-glow);
+        }
+
+        .cta-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 0 25px rgba(177, 0, 255, 0.45);
+            background: var(--accent-gradient);
+        }
+
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--text-primary);
+            cursor: pointer;
+            padding: 0.25rem;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 6rem 2rem 4rem 2rem;
+            text-align: center;
+            position: relative;
+        }
+
+        .badge-container {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(127, 0, 255, 0.1);
+            border: 1px solid rgba(177, 0, 255, 0.25);
+            padding: 0.4rem 1rem;
+            border-radius: 50px;
+            margin-bottom: 2rem;
+            animation: pulse-border 3s infinite alternate ease-in-out;
+            backdrop-filter: blur(10px);
+        }
+
+        .badge-dot {
+            width: 8px;
+            height: 8px;
+            background-color: var(--blue-accent);
+            border-radius: 50%;
+            box-shadow: 0 0 8px var(--blue-accent);
+            display: inline-block;
+            animation: pulse-dot 1.5s infinite alternate ease-in-out;
+        }
+
+        .badge-text {
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            color: #d1d5db;
+        }
+
+        .hero h1 {
+            font-family: var(--font-headings);
+            font-size: 4rem;
+            font-weight: 800;
+            line-height: 1.1;
+            letter-spacing: -1.5px;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero h1 span {
+            background: var(--accent-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            position: relative;
+            display: inline-block;
+        }
+
+        .hero h1 span::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--primary-gradient);
+            border-radius: 2px;
+            opacity: 0.6;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            color: var(--text-secondary);
+            max-width: 600px;
+            margin: 0 auto;
+            font-weight: 400;
+        }
+
+        @keyframes pulse-border {
+            0% {
+                border-color: rgba(177, 0, 255, 0.2);
+                box-shadow: 0 0 10px rgba(177, 0, 255, 0.05);
+            }
+            100% {
+                border-color: rgba(0, 242, 254, 0.4);
+                box-shadow: 0 0 20px rgba(0, 242, 254, 0.15);
+            }
+        }
+
+        @keyframes pulse-dot {
+            0% {
+                transform: scale(0.9);
+                opacity: 0.6;
+            }
+            100% {
+                transform: scale(1.2);
+                opacity: 1;
+                box-shadow: 0 0 12px var(--blue-accent);
+            }
+        }
+
+        /* Hero Logo Styling */
+        .hero-logo-container {
+            margin-bottom: 1.5rem;
+            display: inline-block;
+            position: relative;
+        }
+
+        .hero-logo {
+            width: 96px;
+            height: 96px;
+            border-radius: 22px;
+            object-fit: contain;
+            box-shadow: 0 12px 40px rgba(0, 242, 254, 0.25), 0 0 0 1px rgba(255,255,255,0.1);
+            position: relative;
+            z-index: 2;
+            animation: hero-logo-float 6s infinite alternate ease-in-out;
+        }
+
+        .hero-logo-container::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 110px;
+            height: 110px;
+            background: var(--primary-gradient);
+            filter: blur(20px);
+            opacity: 0.4;
+            transform: translate(-50%, -50%);
+            border-radius: 30px;
+            z-index: 1;
+            animation: hero-logo-glow 6s infinite alternate ease-in-out;
+        }
+
+        @keyframes hero-logo-float {
+            0% { transform: translateY(0) rotate(0deg); }
+            100% { transform: translateY(-8px) rotate(2deg); }
+        }
+
+        @keyframes hero-logo-glow {
+            0% { opacity: 0.3; filter: blur(20px); }
+            100% { opacity: 0.6; filter: blur(25px); }
+        }
+
+        /* MAIN WRAPPER & LAYOUT */
+        .main-layout {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem 8rem 2rem;
+            display: grid;
+            grid-template-columns: 280px 1fr;
+            gap: 4rem;
+            align-items: start;
+        }
+
+        /* SIDEBAR (SCROLLSPY) */
+        .sidebar {
+            position: sticky;
+            top: 100px;
+            padding: 1.5rem;
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 24px;
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            box-shadow: var(--glow-shadow);
+        }
+
+        .sidebar-title {
+            font-family: var(--font-headings);
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+            padding-left: 0.5rem;
+        }
+
+        .spy-menu {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .spy-item a {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 0.7rem 1rem;
+            border-radius: 12px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: var(--transition-fast);
+            border: 1px solid transparent;
+        }
+
+        .spy-item a i {
+            width: 18px;
+            height: 18px;
+            stroke-width: 2px;
+            transition: var(--transition-fast);
+        }
+
+        .spy-item.active a {
+            color: var(--text-primary);
+            background: rgba(255, 255, 255, 0.05);
+            border-color: rgba(255, 255, 255, 0.08);
+            box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.05);
+            font-weight: 600;
+        }
+
+        .spy-item.active a i {
+            color: var(--blue-accent);
+            transform: scale(1.1);
+        }
+
+        .spy-item a:hover {
+            color: var(--text-primary);
+            background: rgba(255, 255, 255, 0.02);
+            padding-left: 1.25rem;
+        }
+
+        /* POLICY CONTENT AREA */
+        .content-area {
+            display: flex;
+            flex-direction: column;
+            gap: 2.5rem;
+        }
+
+        .policy-card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 24px;
+            padding: 2.5rem;
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            box-shadow: var(--glow-shadow);
+            transition: var(--transition-smooth);
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Decorative glass sheen */
+        .policy-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.08) 50%, rgba(255,255,255,0) 100%);
+        }
+
+        .policy-card:hover {
+            transform: translateY(-4px);
+            border-color: rgba(177, 0, 255, 0.2);
+            box-shadow: 0 20px 40px -15px rgba(127, 0, 255, 0.15), var(--glow-shadow);
+        }
+
+        .card-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .icon-container {
+            width: 48px;
+            height: 48px;
+            border-radius: 14px;
+            background: rgba(0, 242, 254, 0.1);
+            border: 1px solid rgba(0, 242, 254, 0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--blue-accent);
+            flex-shrink: 0;
+            transition: var(--transition-smooth);
+            box-shadow: var(--neon-blue-glow);
+        }
+
+        .policy-card:nth-child(even) .icon-container {
+            background: rgba(177, 0, 255, 0.1);
+            border: 1px solid rgba(177, 0, 255, 0.2);
+            color: var(--purple-accent);
+            box-shadow: var(--neon-purple-glow);
+        }
+
+        .policy-card:hover .icon-container {
+            transform: scale(1.1) rotate(5deg);
+        }
+
+        .policy-card h2 {
+            font-family: var(--font-headings);
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .policy-card p {
+            color: var(--text-secondary);
+            font-size: 1.05rem;
+            line-height: 1.7;
+            margin-bottom: 1.25rem;
+        }
+
+        .policy-card p:last-child {
+            margin-bottom: 0;
+        }
+
+        .policy-card ul {
+            list-style: none;
+            padding-left: 0.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .policy-card ul li {
+            position: relative;
+            padding-left: 2rem;
+            color: var(--text-secondary);
+            font-size: 1.05rem;
+        }
+
+        .policy-card ul li::before {
+            content: '';
+            position: absolute;
+            left: 0.5rem;
+            top: 0.75rem;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--blue-accent);
+            box-shadow: 0 0 6px var(--blue-accent);
+        }
+
+        .policy-card:nth-child(even) ul li::before {
+            background: var(--purple-accent);
+            box-shadow: 0 0 6px var(--purple-accent);
+        }
+
+        /* HIGHLIGHT BOX */
+        .highlight-box {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.04);
+            border-left: 4px solid var(--blue-accent);
+            border-radius: 12px;
+            padding: 1.25rem 1.5rem;
+            margin: 1.5rem 0;
+            color: var(--text-primary);
+            font-size: 0.95rem;
+            display: flex;
+            gap: 1rem;
+            align-items: flex-start;
+        }
+
+        .highlight-box i {
+            color: var(--blue-accent);
+            flex-shrink: 0;
+            margin-top: 0.15rem;
+        }
+
+        /* THIRD PARTY SERVICES BLOCK */
+        .services-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.25rem;
+            margin-top: 1.5rem;
+        }
+
+        .service-item {
+            background: rgba(255,255,255,0.02);
+            border: 1px solid rgba(255,255,255,0.05);
+            border-radius: 16px;
+            padding: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+            transition: var(--transition-fast);
+        }
+
+        .service-item:hover {
+            background: rgba(255,255,255,0.04);
+            border-color: rgba(127, 0, 255, 0.2);
+            transform: translateY(-2px);
+        }
+
+        .service-header {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .service-logo {
+            width: 32px;
+            height: 32px;
+            border-radius: 8px;
+            background: rgba(255, 255, 255, 0.05);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            font-size: 0.9rem;
+            color: var(--text-primary);
+        }
+
+        .service-title {
+            font-family: var(--font-headings);
+            font-weight: 600;
+            font-size: 1.05rem;
+            color: var(--text-primary);
+        }
+
+        .service-desc {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            line-height: 1.5;
+        }
+
+        .service-btn {
+            align-self: flex-start;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--blue-accent);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.35rem;
+            transition: var(--transition-fast);
+            margin-top: auto;
+            padding-top: 0.5rem;
+        }
+
+        .service-btn:hover {
+            color: var(--text-primary);
+            padding-left: 0.25rem;
+        }
+
+        /* CONTACT CARD & EMAIL COPY BOX */
+        .contact-wrapper {
+            background: linear-gradient(135deg, rgba(11, 10, 26, 0.6) 0%, rgba(20, 10, 40, 0.6) 100%);
+            border: 1px solid rgba(177, 0, 255, 0.15);
+            box-shadow: 0 20px 40px -10px rgba(127, 0, 255, 0.15), var(--glow-shadow);
+        }
+
+        .email-container {
+            margin-top: 1.5rem;
+            display: flex;
+            align-items: center;
+            background: rgba(7, 6, 16, 0.6);
+            border: 1px solid var(--card-border);
+            border-radius: 16px;
+            padding: 0.5rem 0.5rem 0.5rem 1.25rem;
+            justify-content: space-between;
+            gap: 1rem;
+            flex-wrap: wrap;
+            transition: var(--transition-smooth);
+        }
+
+        .email-container:focus-within,
+        .email-container:hover {
+            border-color: rgba(177, 0, 255, 0.5);
+            box-shadow: 0 0 15px rgba(177, 0, 255, 0.1);
+        }
+
+        .email-info {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .email-info i {
+            color: var(--purple-accent);
+        }
+
+        .email-text {
+            font-family: var(--font-body);
+            font-size: 1.05rem;
+            color: var(--text-primary);
+            font-weight: 500;
+        }
+
+        .email-actions {
+            display: flex;
+            gap: 0.5rem;
+            align-items: center;
+        }
+
+        .email-btn {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            color: var(--text-primary);
+            cursor: pointer;
+            padding: 0.6rem 1.2rem;
+            border-radius: 12px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: var(--transition-fast);
+        }
+
+        .email-btn:hover {
+            background: rgba(255, 255, 255, 0.08);
+            border-color: rgba(255, 255, 255, 0.2);
+            transform: translateY(-1px);
+        }
+
+        .email-btn.btn-primary {
+            background: var(--primary-gradient);
+            border: none;
+            box-shadow: var(--neon-blue-glow);
+        }
+
+        .email-btn.btn-primary:hover {
+            background: var(--hover-gradient);
+            box-shadow: 0 0 15px rgba(0, 242, 254, 0.4);
+        }
+
+        /* Success banner popup */
+        .toast {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            background: rgba(11, 10, 26, 0.9);
+            border: 1px solid var(--blue-accent);
+            box-shadow: var(--neon-blue-glow), 0 10px 30px rgba(0,0,0,0.5);
+            padding: 1rem 1.5rem;
+            border-radius: 16px;
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            transform: translateY(150px);
+            opacity: 0;
+            transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            backdrop-filter: blur(10px);
+        }
+
+        .toast.show {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        .toast i {
+            color: var(--blue-accent);
+        }
+
+        .toast-text {
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        /* FOOTER */
+        footer {
+            border-top: 1px solid var(--card-border);
+            background: rgba(7, 6, 16, 0.85);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            padding: 4rem 2rem;
+            position: relative;
+        }
+
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .footer-brand {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .footer-brand-logo {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            text-decoration: none;
+            font-family: var(--font-headings);
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: var(--text-primary);
+        }
+
+        .footer-brand-logo img {
+            width: 28px;
+            height: 28px;
+            border-radius: 6px;
+            object-fit: contain;
+        }
+
+        .footer-tagline {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 2.5rem;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+
+        .footer-link a {
+            text-decoration: none;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            transition: var(--transition-fast);
+        }
+
+        .footer-link a:hover {
+            color: var(--blue-accent);
+        }
+
+        .footer-bottom {
+            max-width: 1200px;
+            margin: 2.5rem auto 0 auto;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+
+        .scroll-top-btn {
+            position: fixed;
+            bottom: 2rem;
+            left: 2rem;
+            width: 48px;
+            height: 48px;
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            color: var(--text-primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            z-index: 99;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(20px);
+            transition: var(--transition-smooth);
+            backdrop-filter: blur(10px);
+        }
+
+        .scroll-top-btn.show {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        .scroll-top-btn:hover {
+            background: var(--secondary-gradient);
+            border-color: transparent;
+            box-shadow: var(--neon-purple-glow);
+            transform: translateY(-3px);
+        }
+
+        /* MOBILE MENU DRAWER */
+        .mobile-nav-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background: rgba(7, 6, 16, 0.95);
+            z-index: 1000;
+            backdrop-filter: blur(20px);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            pointer-events: none;
+            transition: var(--transition-smooth);
+        }
+
+        .mobile-nav-overlay.open {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .mobile-close-btn {
+            position: absolute;
+            top: 2rem;
+            right: 2rem;
+            background: none;
+            border: none;
+            color: var(--text-primary);
+            cursor: pointer;
+        }
+
+        .mobile-links {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            list-style: none;
+            text-align: center;
+        }
+
+        .mobile-links a {
+            text-decoration: none;
+            color: var(--text-primary);
+            font-family: var(--font-headings);
+            font-size: 1.8rem;
+            font-weight: 700;
+            transition: var(--transition-fast);
+        }
+
+        .mobile-links a:hover {
+            background: var(--accent-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* MOBILE QUICK-JUMP HORIZONTAL NAV */
+        .mobile-chips-wrapper {
+            display: none;
+            position: sticky;
+            top: 73px;
+            z-index: 90;
+            background: rgba(7, 6, 16, 0.7);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border-bottom: 1px solid var(--card-border);
+            padding: 0.75rem 0;
+            overflow-x: auto;
+            white-space: nowrap;
+            scrollbar-width: none; /* Firefox */
+        }
+
+        .mobile-chips-wrapper::-webkit-scrollbar {
+            display: none; /* Chrome/Safari */
+        }
+
+        .mobile-chips {
+            display: flex;
+            gap: 0.5rem;
+            padding: 0 1rem;
+        }
+
+        .chip-item {
+            text-decoration: none;
+            color: var(--text-secondary);
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--card-border);
+            padding: 0.4rem 0.9rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            transition: var(--transition-fast);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+        }
+
+        .chip-item i {
+            width: 14px;
+            height: 14px;
+        }
+
+        .chip-item.active {
+            color: #ffffff;
+            background: var(--primary-gradient);
+            border-color: transparent;
+            box-shadow: var(--neon-blue-glow);
+        }
+
+        /* RESPONSIVE BREAKPOINTS */
+        @media (max-width: 1024px) {
+            .main-layout {
+                grid-template-columns: 1fr;
+                gap: 2.5rem;
+            }
+
+            .sidebar {
+                display: none;
+            }
+
+            .mobile-chips-wrapper {
+                display: block;
+            }
+
+            .hero h1 {
+                font-size: 3rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links, .nav-container .cta-btn {
+                display: none;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            .hero {
+                padding: 4rem 1.5rem 3rem 1.5rem;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero p {
+                font-size: 1.1rem;
+            }
+
+            .main-layout {
+                padding: 0 1rem 6rem 1rem;
+            }
+
+            .policy-card {
+                padding: 1.75rem;
+                border-radius: 20px;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .email-container {
+                padding: 1rem;
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .email-actions {
+                flex-direction: column;
+                margin-top: 0.5rem;
+            }
+
+            .email-btn {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .footer-container {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 1.5rem;
+            }
+
+            .footer-links {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+                gap: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ANIMATED BACKGROUND -->
+    <div class="bg-shapes">
+        <div class="bg-shape bg-shape-1"></div>
+        <div class="bg-shape bg-shape-2"></div>
+        <div class="bg-shape bg-shape-3"></div>
+    </div>
+    
+    <!-- INTERACTIVE MOUSE GLOW -->
+    <div class="interactive-glow" id="mouseGlow"></div>
+
+    <!-- HEADER / NAVIGATION -->
+    <header id="header">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <img src="ic_launcher_playstore.png" alt="NumBro Logo">
+                <span>Num<span class="logo-text">Bro</span></span>
+            </a>
+            
+            <ul class="nav-links">
+                <li class="nav-link"><a href="#introduction">Overview</a></li>
+                <li class="nav-link"><a href="#collection">Collection</a></li>
+                <li class="nav-link"><a href="#ads">Ads</a></li>
+                <li class="nav-link"><a href="#thirdparty">Third-Party</a></li>
+                <li class="nav-link"><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="mailto:neerajkajal025@gmail.com" class="cta-btn">
+                <i data-lucide="download" style="width:16px;height:16px;"></i> Get App Support
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation">
+                <i data-lucide="menu" style="width:28px;height:28px;"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- MOBILE NAVIGATION OVERLAY -->
+    <div class="mobile-nav-overlay" id="mobileNav">
+        <button class="mobile-close-btn" id="menuClose" aria-label="Close Menu">
+            <i data-lucide="x" style="width:36px;height:36px;"></i>
+        </button>
+        <ul class="mobile-links">
+            <li><a href="#introduction" class="mobile-nav-item">Overview</a></li>
+            <li><a href="#collection" class="mobile-nav-item">Information Collection</a></li>
+            <li><a href="#ads" class="mobile-nav-item">Advertisements</a></li>
+            <li><a href="#thirdparty" class="mobile-nav-item">Third-Party Services</a></li>
+            <li><a href="#children" class="mobile-nav-item">Children's Privacy</a></li>
+            <li><a href="#security" class="mobile-nav-item">Data Security</a></li>
+            <li><a href="#contact" class="mobile-nav-item">Contact Us</a></li>
+        </ul>
+    </div>
+
+    <!-- MOBILE CHIPS NAV -->
+    <div class="mobile-chips-wrapper">
+        <div class="mobile-chips">
+            <a href="#introduction" class="chip-item active" data-sec="introduction"><i data-lucide="info"></i>Overview</a>
+            <a href="#collection" class="chip-item" data-sec="collection"><i data-lucide="database"></i>Collection</a>
+            <a href="#ads" class="chip-item" data-sec="ads"><i data-lucide="megaphone"></i>Ads</a>
+            <a href="#thirdparty" class="chip-item" data-sec="thirdparty"><i data-lucide="globe"></i>Third-Party</a>
+            <a href="#children" class="chip-item" data-sec="children"><i data-lucide="users"></i>Children</a>
+            <a href="#security" class="chip-item" data-sec="security"><i data-lucide="shield"></i>Security</a>
+            <a href="#changes" class="chip-item" data-sec="changes"><i data-lucide="refresh-cw"></i>Changes</a>
+            <a href="#contact" class="chip-item" data-sec="contact"><i data-lucide="mail"></i>Contact</a>
+        </div>
+    </div>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-logo-container">
+            <img src="ic_launcher_playstore.png" alt="NumBro App Logo" class="hero-logo">
+        </div>
+        <div class="badge-container">
+            <span class="badge-dot"></span>
+            <span class="badge-text">Last Updated: May 2026</span>
+        </div>
+        <h1>Privacy Policy for <span>NumBro</span></h1>
+        <p>Your privacy is extremely important to us. Discover how our Android application handles data and respects your boundaries.</p>
+    </section>
+
+    <!-- MAIN GRID LAYOUT -->
+    <main class="main-layout">
+        
+        <!-- STICKY SIDEBAR -->
+        <aside class="sidebar">
+            <div class="sidebar-title">Sections</div>
+            <ul class="spy-menu">
+                <li class="spy-item active" data-sec="introduction">
+                    <a href="#introduction"><i data-lucide="info"></i>Overview</a>
+                </li>
+                <li class="spy-item" data-sec="collection">
+                    <a href="#collection"><i data-lucide="database"></i>Collection</a>
+                </li>
+                <li class="spy-item" data-sec="ads">
+                    <a href="#ads"><i data-lucide="megaphone"></i>Advertisements</a>
+                </li>
+                <li class="spy-item" data-sec="thirdparty">
+                    <a href="#thirdparty"><i data-lucide="globe"></i>Third-Party</a>
+                </li>
+                <li class="spy-item" data-sec="children">
+                    <a href="#children"><i data-lucide="users"></i>Children's Privacy</a>
+                </li>
+                <li class="spy-item" data-sec="security">
+                    <a href="#security"><i data-lucide="shield"></i>Data Security</a>
+                </li>
+                <li class="spy-item" data-sec="changes">
+                    <a href="#changes"><i data-lucide="refresh-cw"></i>Policy Changes</a>
+                </li>
+                <li class="spy-item" data-sec="contact">
+                    <a href="#contact"><i data-lucide="mail"></i>Contact Us</a>
+                </li>
+            </ul>
+        </aside>
+
+        <!-- CONTENT CARD WORKFLOW -->
+        <section class="content-area">
+            
+            <!-- OVERVIEW / WELCOME -->
+            <div class="policy-card" id="introduction">
+                <div class="card-header">
+                    <div class="icon-container">
+                        <i data-lucide="info"></i>
+                    </div>
+                    <h2>NumBro Overview</h2>
+                </div>
+                <p>NumBro respects and guards your personal space. This Privacy Policy is designed to clearly explain how our application handles information, ensuring high transparency and complete confidence when using our utility features.</p>
+                <div class="highlight-box">
+                    <i data-lucide="shield-check" style="width:24px;height:24px;"></i>
+                    <div>
+                        <strong>Our Privacy Promise:</strong> NumBro does not monitor, harvest, or log any personal data directly. The app runs locally with full respect for your device safety.
+                    </div>
+                </div>
+            </div>
+
+            <!-- INFORMATION COLLECTION -->
+            <div class="policy-card" id="collection">
+                <div class="card-header">
+                    <div class="icon-container">
+                        <i data-lucide="database"></i>
+                    </div>
+                    <h2>Information Collection & Use</h2>
+                </div>
+                <p>We believe in absolute data minimization. Our structural code is written to process your interactions entirely on your terminal device.</p>
+                <ul>
+                    <li><strong>No Personal Logs:</strong> NumBro does not collect, store, or share any personal information, names, contacts, locations, or files from users.</li>
+                    <li><strong>Offline Operations:</strong> Core number translation utilities and sound synthesis actions execute inside the sandbox, requiring zero network transmission of inputs.</li>
+                </ul>
+            </div>
+
+            <!-- ADVERTISEMENTS -->
+            <div class="policy-card" id="ads">
+                <div class="card-header">
+                    <div class="icon-container">
+                        <i data-lucide="megaphone"></i>
+                    </div>
+                    <h2>Advertisements</h2>
+                </div>
+                <p>To help support the ongoing developer maintenance of NumBro as a free application, we display subtle third-party advertising structures inside our layouts.</p>
+                <p>Our app integrates standard, official industry-grade advertising utilities such as <strong>Google AdMob</strong>. These advertising nodes may process minimal identifier logs automatically (like IP address, mobile advertising identifiers, and device details) to correctly serve personalized or non-personalized advertisements to your screen.</p>
+                <div class="highlight-box">
+                    <i data-lucide="fingerprint" style="width:24px;height:24px;"></i>
+                    <div>
+                        These advertising networks operate governed by their respective cloud privacy agreements, using device identifiers to manage ad frequency and optimize display grids.
+                    </div>
+                </div>
+            </div>
+
+            <!-- THIRD PARTY SERVICES -->
+            <div class="policy-card" id="thirdparty">
+                <div class="card-header">
+                    <div class="icon-container">
+                        <i data-lucide="globe"></i>
+                    </div>
+                    <h2>Third-Party Services</h2>
+                </div>
+                <p>NumBro runs on top of core operational platforms provided by Google. These platforms may collect minimal diagnostic parameters according to their separate legal policies.</p>
+                
+                <div class="services-grid">
+                    <!-- Google AdMob -->
+                    <div class="service-item">
+                        <div class="service-header">
+                            <div class="service-logo" style="background: rgba(249, 171, 0, 0.1); color: #f9ab00;">AM</div>
+                            <span class="service-title">Google AdMob</span>
+                        </div>
+                        <p class="service-desc">Delivers relevant ads and monitors impressions to keep our system sustainable for users worldwide.</p>
+                        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" class="service-btn">
+                            AdMob Policy <i data-lucide="external-link" style="width:12px;height:12px;"></i>
+                        </a>
+                    </div>
+                    <!-- Google Play Services -->
+                    <div class="service-item">
+                        <div class="service-header">
+                            <div class="service-logo" style="background: rgba(66, 133, 244, 0.1); color: #4285f4;">GP</div>
+                            <span class="service-title">Google Play Services</span>
+                        </div>
+                        <p class="service-desc">Provides the infrastructure, core libraries, and standard security framework powering Android apps.</p>
+                        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" class="service-btn">
+                            Play Services Policy <i data-lucide="external-link" style="width:12px;height:12px;"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CHILDREN'S PRIVACY -->
+            <div class="policy-card" id="children">
+                <div class="card-header">
+                    <div class="icon-container">
+                        <i data-lucide="users"></i>
+                    </div>
+                    <h2>Children's Privacy</h2>
+                </div>
+                <p>Protecting the safety of children online is a vital corporate and moral mandate. NumBro is suitable for general audiences and is fully compliant with modern global standards.</p>
+                <p>We do not knowingly collect, target, or store any personal data belonging to children under the age of 13. If any parent discovers that their child has sent details to our support email, we will instantly delete such information from our private records upon request.</p>
+            </div>
+
+            <!-- DATA SECURITY -->
+            <div class="policy-card" id="security">
+                <div class="card-header">
+                    <div class="icon-container">
+                        <i data-lucide="shield"></i>
+                    </div>
+                    <h2>Data Security</h2>
+                </div>
+                <p>We take security architecture seriously, choosing the ultimate protection strategy: **never collecting the data in the first place**.</p>
+                <p>Since NumBro processes all interactions inside the localized RAM layout of your mobile device and transmits zero personal files to external databases, there is no personal user data stored on external servers that could be subject to hacking or leaks.</p>
+            </div>
+
+            <!-- CHANGES TO PRIVACY POLICY -->
+            <div class="policy-card" id="changes">
+                <div class="card-header">
+                    <div class="icon-container">
+                        <i data-lucide="refresh-cw"></i>
+                    </div>
+                    <h2>Changes to This Privacy Policy</h2>
+                </div>
+                <p>We may periodically update our operational privacy policies to reflect functional revisions, new Android APIs, or advertising network requirements.</p>
+                <p>Any updates we issue will be made transparently by posting the new version on this digital platform. We encourage you to review this index periodically for any adjustments. Changes take effect instantly upon publication.</p>
+            </div>
+
+            <!-- CONTACT US -->
+            <div class="policy-card contact-wrapper" id="contact">
+                <div class="card-header">
+                    <div class="icon-container">
+                        <i data-lucide="mail"></i>
+                    </div>
+                    <h2>Contact Support</h2>
+                </div>
+                <p>If you have any questions about this Privacy Policy, have features to request, or require immediate developer assistance with NumBro, please get in touch with our team.</p>
+                
+                <div class="email-container">
+                    <div class="email-info">
+                        <i data-lucide="mail" style="width:20px;height:20px;"></i>
+                        <span class="email-text" id="targetEmail">neerajkajal025@gmail.com</span>
+                    </div>
+                    <div class="email-actions">
+                        <button class="email-btn" onclick="copyEmail()" id="copyBtn">
+                            <i data-lucide="copy" style="width:16px;height:16px;"></i> Copy Email
+                        </button>
+                        <a href="mailto:neerajkajal025@gmail.com" class="email-btn btn-primary">
+                            <i data-lucide="send" style="width:16px;height:16px;"></i> Send Message
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="#" class="footer-brand-logo">
+                    <img src="ic_launcher_playstore.png" alt="NumBro Logo">
+                    <span>Num<span style="background: var(--primary-gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Bro</span></span>
+                </a>
+                <span class="footer-tagline">Making number learning fun and secure.</span>
+            </div>
+
+            <ul class="footer-links">
+                <li class="footer-link"><a href="#introduction">Overview</a></li>
+                <li class="footer-link"><a href="#collection">Data Collection</a></li>
+                <li class="footer-link"><a href="#ads">Advertisements</a></li>
+                <li class="footer-link"><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-bottom">
+            <span>&copy; <span id="currentYear">2026</span> NumBro app. All rights reserved.</span>
+            <span>Made with precision for mobile safety.</span>
+        </div>
+    </footer>
+
+    <!-- BACK TO TOP BUTTON -->
+    <button class="scroll-top-btn" id="scrollTopBtn" onclick="scrollToTop()" aria-label="Scroll to top">
+        <i data-lucide="arrow-up" style="width:20px;height:20px;"></i>
+    </button>
+
+    <!-- CLIPBOARD TOAST -->
+    <div class="toast" id="toast">
+        <i data-lucide="check-circle" style="width:20px;height:20px;"></i>
+        <span class="toast-text">Email copied to clipboard!</span>
+    </div>
+
+    <!-- JAVASCRIPT CONTROLS -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Dynamically set current year in footer
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+        // Mouse coordinates background tracker for moving glass spotlight glow (Desktop Only)
+        const mouseGlow = document.getElementById('mouseGlow');
+        if (window.matchMedia('(min-width: 1025px)').matches) {
+            window.addEventListener('mousemove', (e) => {
+                mouseGlow.style.left = e.clientX + 'px';
+                mouseGlow.style.top = e.clientY + 'px';
+            });
+        }
+
+        // Sticky navigation glass effects on scroll
+        const header = document.getElementById('header');
+        const scrollTopBtn = document.getElementById('scrollTopBtn');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 40) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+
+            if (window.scrollY > 400) {
+                scrollTopBtn.classList.add('show');
+            } else {
+                scrollTopBtn.classList.remove('show');
+            }
+        });
+
+        // Scroll back to top
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+
+        // Copy Email to clipboard functionality
+        function copyEmail() {
+            const emailText = document.getElementById('targetEmail').innerText;
+            const copyBtn = document.getElementById('copyBtn');
+            const toast = document.getElementById('toast');
+
+            navigator.clipboard.writeText(emailText).then(() => {
+                // Show success toast
+                toast.classList.add('show');
+                
+                // Change copy button look temporarily
+                copyBtn.innerHTML = `<i data-lucide="check" style="width:16px;height:16px;stroke-width:3px;color:#00f2fe;"></i> Copied!`;
+                lucide.createIcons({
+                    attrs: {
+                        class: 'lucide-custom'
+                    },
+                    nameAttr: 'data-lucide'
+                });
+
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                }, 3000);
+
+                setTimeout(() => {
+                    copyBtn.innerHTML = `<i data-lucide="copy" style="width:16px;height:16px;"></i> Copy Email`;
+                    lucide.createIcons();
+                }, 4000);
+            }).catch(err => {
+                console.error('Could not copy text: ', err);
+            });
+        }
+
+        // Mobile responsive overlay menu controls
+        const menuToggle = document.getElementById('menuToggle');
+        const mobileNav = document.getElementById('mobileNav');
+        const menuClose = document.getElementById('menuClose');
+        const mobileNavItems = document.querySelectorAll('.mobile-nav-item');
+
+        menuToggle.addEventListener('click', () => {
+            mobileNav.classList.add('open');
+            document.body.style.overflow = 'hidden'; // Stop page scroll
+        });
+
+        const closeMobileMenu = () => {
+            mobileNav.classList.remove('open');
+            document.body.style.overflow = 'auto'; // Restore page scroll
+        };
+
+        menuClose.addEventListener('click', closeMobileMenu);
+        mobileNavItems.forEach(item => {
+            item.addEventListener('click', closeMobileMenu);
+        });
+
+        // ScrollSpy mechanism for highlighted active sidebar and mobile chips
+        const sections = document.querySelectorAll('.policy-card');
+        const sidebarItems = document.querySelectorAll('.spy-item');
+        const chipItems = document.querySelectorAll('.chip-item');
+
+        const spyOptions = {
+            root: null,
+            rootMargin: '-20% 0px -60% 0px', // Trigger when section is in upper-mid viewport
+            threshold: 0.1
+        };
+
+        const spyObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const activeId = entry.target.getAttribute('id');
+                    
+                    // Update Desktop Sidebar active states
+                    sidebarItems.forEach(item => {
+                        if (item.getAttribute('data-sec') === activeId) {
+                            item.classList.add('active');
+                        } else {
+                            item.classList.remove('active');
+                        }
+                    });
+
+                    // Update Mobile Chips active states
+                    chipItems.forEach(chip => {
+                        if (chip.getAttribute('data-sec') === activeId) {
+                            chip.classList.add('active');
+                            // Scroll horizontal chip bar to center the active chip
+                            chip.scrollIntoView({
+                                behavior: 'smooth',
+                                block: 'nearest',
+                                inline: 'center'
+                            });
+                        } else {
+                            chip.classList.remove('active');
+                        }
+                    });
+                }
+            });
+        }, spyOptions);
+
+        sections.forEach(section => {
+            spyObserver.observe(section);
+        });
+
+    </script>
+</body>
+</html>
